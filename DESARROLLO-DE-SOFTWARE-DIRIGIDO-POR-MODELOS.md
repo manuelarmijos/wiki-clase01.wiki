@@ -1,14 +1,13 @@
 **Tema**: DESARROLLO DE SOFTWARE DIRIGIDO POR MODELOS Conceptos teóricos y su aplicación práctica (revisar enlace en la bibliografía)
 
-## Resumen
 ### 1. El ciclo de vida dirigido por modelos
 
-### 2. Orígenes de MDD:<br/>
+### 2. Orígenes de MDD<br/>
 MDD es la evolución natural de la Ingeniería de Software basada en modelos constituida de las reformulaciones y asociaciones de ideas anteriores, enriquecida mediante el agregado de transformaciones automáticas entre modelos. 
 MDD en sus orígenes mantiene una fuerte coincidencia con el concepto de Abstracción y refinamientos sucesivos que se limitan a transformar un modelo formal en otro modelo formal escrito en el mismo lenguaje, mientras que MDD es más amplio pues ofrece la posibilidad de transformar modelos escritos en distintos lenguajes.
 
 
-### 3. Beneficios de MDD
+### 3. Beneficios de MDD<br/>
 MDD permite mejorar las prácticas corrientes de desarrollo de software, cuyas ventajas son las siguientes:
 * Incremento en la productividad: MDD reduce los costos en Desarrollo de Software mediante la generación automática del código y otros artefactos a partir de los modelos.
 * Adaptación a los cambios tecnológicos: MDD ayuda a solucionar el problema de los componentes de software que se vuelvan obsoletos a través de una arquitectura fácil de mantener donde los cambios se implementan rápida y consistentemente, habilitando una migración eficiente de los componentes hacia las nuevas tecnologías.
