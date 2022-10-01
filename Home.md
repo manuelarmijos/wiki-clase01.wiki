@@ -10,6 +10,6 @@ MDD en sus orígenes mantiene una fuerte coincidencia con el concepto de Abstrac
 
 * Beneficios de MDD
 MMDD permite mejorar las prácticas corrientes de desarrollo de software, cuyas ventajas son las siguientes:
-*** Incremento en la productividad:
+> Incremento en la productividad:
 
 
