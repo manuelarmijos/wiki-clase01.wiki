@@ -1,5 +1,3 @@
-**Tema**: DESARROLLO DE SOFTWARE DIRIGIDO POR MODELOS Conceptos teóricos y su aplicación práctica (revisar enlace en la bibliografía)
-
 ### 1. El ciclo de vida dirigido por modelos
 
 ### 2. Orígenes de MDD<br/>
