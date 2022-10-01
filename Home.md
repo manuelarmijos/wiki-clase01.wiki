@@ -1,7 +1,7 @@
 **Tema**: DESARROLLO DE SOFTWARE DIRIGIDO POR MODELOS Conceptos teóricos y su aplicación práctica (revisar enlace en la bibliografía)
 
-**Desarrollo:**
-*** El ciclo de vida dirigido por modelos**
+**Desarrollo:
+** El ciclo de vida dirigido por modelos**
 
 *** Orígenes de MDD**
 MDD es la evolución natural de la Ingeniería de Software basada en modelos constituida de las reformulaciones y asociaciones de ideas anteriores, enriquecida mediante el agregado de transformaciones automáticas entre modelos. 
