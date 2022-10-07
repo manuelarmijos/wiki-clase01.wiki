@@ -1,3 +1,7 @@
+# Desarrollo Dirigido por Modelos
+
+El MDD es un paradigma de desarrollo de software, en el cual se usan los modelos para representar tanto los sistemas como los artefactos de software. Los modelos se especifican primero a un alto nivel de abstracción y de forma independiente de la tecnología, luego mediante transformaciones se puede llegar a modelos concretos y finalmente a la generación de código fuente.
+
 ### 1. El ciclo de vida dirigido por modelos
 El ciclo de vida dirigido por modelos se basa en las mismas fases de desarrollo de software tradicional, siendo la principal diferencia los productos o artefactos resultantes de cada fase.
 
