@@ -9,6 +9,8 @@ EL MDD identifica distintos tipos de modelos:
 * IMs - Implementation Model.- Modelos que representan el código fuente en sí mismo.
 A continuación se muestra los modelos resultantes de cada fase de del desarrollo de software:
 
+![](https://github.com/manuelarmijos/wiki-clase01/blob/main/mdd_ciclo_vida.png)
+En el desarrollo de software tradicional las transormaciones entre modelos la mayoría de veces son realizadas con la intervención humana, en cambio las transformaciones en MDD son ejecutadas por herramientas. A continuación se muestra los tres pasos principales en el proceso MDD:
 
 
 ### 2. Orígenes de MDD<br/>
