@@ -1,4 +1,15 @@
 ### 1. El ciclo de vida dirigido por modelos
+El ciclo de vida dirigido por modelos se basa en las mismas fases de desarrollo de software tradicional, siendo la principal diferencia los productos o artefactos resultantes de cada fase.
+
+EL MDD identifica distintos tipos de modelos:
+
+* CIMs - Computacional Independent Model.- Modelos con alto nive de abstracción independiente del cualquier metodología comutacional
+* PIMs - Plataform Independent Model.- Modelos independientes de cualquier tecnología de implementación
+* PSM - Platform Specific Model.- Modelos que especifican el sistema en términos de contrucciones de implementación disponibles en alguna tecnología específica
+* IMs - Implementation Model.- Modelos que representan el código fuente en sí mismo.
+A continuación se muestra los modelos resultantes de cada fase de del desarrollo de software:
+
+
 
 ### 2. Orígenes de MDD<br/>
 MDD es la evolución natural de la Ingeniería de Software basada en modelos constituida de las reformulaciones y asociaciones de ideas anteriores, enriquecida mediante el agregado de transformaciones automáticas entre modelos. 
