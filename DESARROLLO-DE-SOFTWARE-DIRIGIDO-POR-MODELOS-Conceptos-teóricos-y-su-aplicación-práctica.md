@@ -13,6 +13,9 @@ A continuación se muestra los modelos resultantes de cada fase de del desarroll
 En el desarrollo de software tradicional las transormaciones entre modelos la mayoría de veces son realizadas con la intervención humana, en cambio las transformaciones en MDD son ejecutadas por herramientas. A continuación se muestra los tres pasos principales en el proceso MDD:
 
 
+![](https://github.com/manuelarmijos/wiki-clase01/blob/main/mdd_pasos_principales.png)
+
+
 ### 2. Orígenes de MDD<br/>
 MDD es la evolución natural de la Ingeniería de Software basada en modelos constituida de las reformulaciones y asociaciones de ideas anteriores, enriquecida mediante el agregado de transformaciones automáticas entre modelos. 
 MDD en sus orígenes mantiene una fuerte coincidencia con el concepto de Abstracción y refinamientos sucesivos que se limitan a transformar un modelo formal en otro modelo formal escrito en el mismo lenguaje, mientras que MDD es más amplio pues ofrece la posibilidad de transformar modelos escritos en distintos lenguajes.
